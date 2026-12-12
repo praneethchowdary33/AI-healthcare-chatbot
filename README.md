@@ -43,7 +43,7 @@ An AI-powered healthcare information chatbot built using Python, Flask, and Goog
    python app.py
 
 8. Open in your browser:
-   http://127.0.0.1:5000
+   Live Demo: https://ai-healthcare-chatbot-gg9q.onrender.com
 
 ## Disclaimer
 This chatbot provides general healthcare information only.
