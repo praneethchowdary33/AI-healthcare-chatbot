@@ -25,57 +25,30 @@ An AI-powered healthcare information chatbot built using Python, Flask, and Goog
 
 - Conversation history management
 
-- Emergency warning signs and medical disclaimer guidance
-
-- Automatic API retry mechanism for temporary failures
-
 - Interactive and user-friendly chat interface
 
 ## Installation
 
-## Installation
-
 1. Clone the repository:
-
-   ```bash
    git clone https://github.com/praneethchowdary33/AI-healthcare-chatbot.git
-   ```
 
 2. Navigate to the project folder:
-
-   ```bash
    cd AI-healthcare-chatbot
-   ```
 
 3. Create a virtual environment:
-
-   ```bash
    python -m venv .venv
-   ```
 
 4. Activate the virtual environment (Windows):
-
-   ```bash
    .venv\Scripts\activate
-   ```
 
 5. Install the required dependencies:
-
-   ```bash
    pip install -r requirements.txt
-   ```
 
-6. Create a `.env` file in the project root directory and add your Gemini API key:
-
-   ```env
+7. Create a `.env` file in the project root directory and add your Gemini API key:
    GEMINI_API_KEY=your_api_key_here
-   ```
 
-7. Run the Flask application:
-
-   ```bash
+8. Run the Flask application:
    python app.py
-   ```
    
 ## Live Demo
 
